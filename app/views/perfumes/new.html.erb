@@ -1,0 +1,51 @@
+<%= form_for(@perfume, class: 'form-horizontal', role: 'form') do |f| %>
+  <div class="perfume-container">
+    <div class="col-12">
+      <p>Q1. あなたにとって「自然」を最も感じるのは…</p>
+    </div>
+    <div class="col-6">
+      <%= f.radio_button :question1, "1", id: "custom_id1" %>
+      <label for="custom_id1">山・森・海など、人の手があまり入っていない場所</label>
+
+      <%= f.radio_button :question1, "2", id: "custom_id2" %>
+      <label for="custom_id2">公園・街路樹・川沿いなど、生活の中にある緑</label>
+    </div>
+
+    <div class="col-12">
+      <p>Q2. 「自然はどこにあるのか」と聞かれたら、近いのは…</p>
+    </div>
+    <div class="col-6">
+      <%= f.radio_button :question2, "1", id: "custom_id3" %>
+      <label for="custom_id3">人間の生活圏の外側（自然は人間と分かれて存在する）</label>
+
+      <%= f.radio_button :question2, "2", id: "custom_id4" %>
+      <label for="custom_id4">人間の生活圏の内側にもある（自然と人間は混ざり合っている）</label>
+    </div>
+
+    <div class="col-12">
+      <p>Q3. 「自然」として大切だと思うのは…</p>
+    </div>
+    <div class="col-6">
+      <%= f.radio_button :question3, "1", id: "custom_id5" %>
+      <label for="custom_id5">生き物・地形・水・気候など、客観的に存在するもの</label>
+
+      <%= f.radio_button :question3, "2", id: "custom_id6" %>
+      <label for="custom_id6">人が感じる美しさ・懐かしさなど、主観や文化も含むもの</label>
+    </div>
+
+    <div class="col-12">
+      <p>Q4. 自然と人間社会のこれからは、どちらに近い？</p>
+    </div>
+    <div class="col-6">
+      <%= f.radio_button :question4, "1", id: "custom_id7" %>
+      <label for="custom_id7">人間の活動を抑え、自然をできるだけ守るべきだ</label>
+
+      <%= f.radio_button :question4, "2", id: "custom_id8" %>
+      <label for="custom_id8">技術や制度で調整し、自然と暮らしを両立させるべきだ</label>
+    </div>
+  </div>
+
+  <div class="sindanbotan">
+    <%= f.submit " 結果 " %>
+  </div>
+<% end %>
